@@ -95,7 +95,7 @@ function FormControl({ ...props }: React.ComponentProps<typeof Slot>) {
 function FormDescription({ className, ...props }: React.ComponentProps<'p'>) {
   const { formDescriptionId } = useFormField()
 
-  return <p className={cn('text-sm text-muted-foreground', className)} data-slot="form-description" id={formDescriptionId} {...props} />
+  return <p className={cn('type-body-sm text-muted-foreground', className)} data-slot="form-description" id={formDescriptionId} {...props} />
 }
 
 function FormMessage({ className, ...props }: React.ComponentProps<'p'>) {
@@ -106,7 +106,7 @@ function FormMessage({ className, ...props }: React.ComponentProps<'p'>) {
     return null
   }
 
-  return <p className={cn('text-sm font-medium text-destructive', className)} data-slot="form-message" id={formMessageId} {...props}>{body}</p>
+  return <p className={cn('type-control text-destructive', className)} data-slot="form-message" id={formMessageId} {...props}>{body}</p>
 }
 
 export {

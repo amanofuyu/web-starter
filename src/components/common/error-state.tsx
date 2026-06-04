@@ -14,12 +14,12 @@ export function ErrorState({
   ...props
 }: ErrorStateProps) {
   return (
-    <div className={cn('rounded-lg border border-destructive/30 bg-destructive/5 p-6', className)} {...props}>
+    <div className={cn('glass-inset border-error/30 bg-error-soft p-[var(--space-6)] text-error-soft-foreground', className)} {...props}>
       <div className="flex gap-3">
-        <AlertTriangle className="mt-0.5 size-5 text-destructive" />
+        <AlertTriangle className="icon-section mt-0.5 text-error" />
         <div>
-          <h2 className="font-semibold text-destructive">{title}</h2>
-          <p className="mt-1 text-sm leading-6 text-muted-foreground">{description}</p>
+          <h2 className="type-card-title text-error">{title}</h2>
+          <p className="type-body-sm mt-1 text-muted-foreground">{description}</p>
         </div>
       </div>
     </div>
