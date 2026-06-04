@@ -8,7 +8,18 @@ corepack pnpm@11.5.1 build
 docker build -t c-starter .
 ```
 
-如果出现 `permission denied while trying to connect to the docker API at unix:///var/run/docker.sock`，说明当前用户不能访问 Docker socket。通常需要把用户加入 `docker` 组后重新登录，或在有权限的终端中运行 Docker 命令。
+如果出现 `permission denied while trying to connect to the docker API at unix:///var/run/docker.sock`，先检查当前会话是否已经加载 `docker` 组：
+
+```bash
+id
+getent group docker
+```
+
+如果 `getent group docker` 中已有当前用户，但 `id` 没有显示 `docker` 组，说明只是当前 shell 会话没有刷新用户组。重新登录 WSL 后普通 `docker` 命令应可用；在当前会话内也可以临时使用：
+
+```bash
+sg docker -c 'docker build -t c-starter .'
+```
 
 ## 运行
 
