@@ -1,0 +1,49 @@
+# 架构决策记录
+
+## 2026-06-04：依赖版本与安装方式
+
+安装前通过官方文档和 npm registry 查询版本。核心版本如下：
+
+- Node.js：24 LTS，项目用 `.nvmrc` 固定为 `24`。
+- pnpm：registry 最新为 `11.5.1`，使用 `packageManager` 和 `corepack pnpm@11.5.1` 固定。
+- Next.js：`16.2.7`。
+- React / React DOM：`19.2.7`。
+- Tailwind CSS：`4.3.0`，使用 `@tailwindcss/postcss`。
+- shadcn/ui CLI：`4.10.0`，组件源码 vendored 到 `src/components/ui`。
+- @antfu/eslint-config：`9.0.0`。
+- TanStack Query：`5.101.0`。
+- React Hook Form：`7.77.0`。
+- Zod：`4.4.3`。
+- Vitest：`4.1.8`。
+- Playwright：`1.60.0`。
+- motion：`12.40.0`。
+
+`pnpm-workspace.yaml` 启用 `minimumReleaseAge: 1440` 和 `minimumReleaseAgeStrict: true`。因此 `@eslint-react/eslint-plugin` 使用已过成熟期的 `5.8.10`，而不是当天刚发布的 `5.8.11`。
+
+## 2026-06-04：选择 Next.js App Router
+
+项目定位是 C 端 starter，需要首屏和 SEO 友好。App Router 与 Server Components 能让页面级数据默认在服务端读取，减少客户端 bundle 和缓存误用。
+
+## 2026-06-04：使用 Docker standalone output
+
+`next.config.ts` 启用 `output: 'standalone'`。Docker runtime 运行 `.next/standalone/server.js`，避免生产容器依赖完整源码和 dev 依赖。
+
+## 2026-06-04：使用 shadcn/ui
+
+shadcn/ui 以源码形式进入仓库，适合 Codex 阅读和局部维护。`src/components/ui` 不放业务逻辑；跨页面稳定行为放到 `src/components/common`。
+
+## 2026-06-04：使用 Antfu ESLint，不默认加入 Prettier
+
+`@antfu/eslint-config` 同时覆盖 lint 和风格规则，减少格式工具重复配置。shadcn vendored 源码区对 Fast Refresh 导出规则做局部关闭。
+
+## 2026-06-04：限制 TanStack Query 使用范围
+
+页面首屏和 SEO 数据通过 Server Components 获取。TanStack Query 只用于用户触发的客户端刷新、弹窗、轮询或乐观更新等交互场景。
+
+## 2026-06-04：v1 不加入认证 provider
+
+资料页只是“看起来像登录后”的示例。真实认证涉及 provider、权限和缓存隔离，必须在具体项目中单独确认。
+
+## 2026-06-04：不构建 CLI
+
+本仓库是单模板 starter，不做模板市场、多模板 monorepo 或生成器 CLI，降低维护面和选择成本。
