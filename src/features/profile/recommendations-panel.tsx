@@ -24,7 +24,7 @@ export function RecommendationsPanel() {
 
   return (
     <Card className="overflow-hidden">
-      <CardHeader className="flex flex-row items-center justify-between gap-3">
+      <CardHeader className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
         <div>
           <CardTitle className="flex items-center gap-2">
             <Sparkles className="icon-control text-primary" />
@@ -42,7 +42,7 @@ export function RecommendationsPanel() {
           {(data?.items ?? []).map((item, index) => (
             <motion.div
               animate={{ opacity: 1, y: 0 }}
-              className="glass-inset p-[var(--space-3)]"
+              className="rounded-[var(--radius-control)] border bg-background p-[var(--space-3)]"
               initial={{ opacity: 0, y: 8 }}
               key={item.id}
               transition={{ delay: index * 0.05, duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}

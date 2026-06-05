@@ -26,7 +26,7 @@ export default async function ProfilePage() {
         />
 
         <div className="mt-8 grid items-start gap-6 lg:grid-cols-[0.9fr_1fr]">
-          <Card>
+          <Card className="self-start">
             <CardHeader>
               <div className="flex items-center gap-4">
                 <Avatar className="size-12">

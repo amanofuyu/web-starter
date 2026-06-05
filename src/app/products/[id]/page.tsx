@@ -53,7 +53,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </AppButton>
 
         <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_0.72fr]">
-          <div>
+          <div className="surface-panel accent-rail p-[var(--space-8)] pl-[calc(var(--space-8)+0.75rem)]">
             <Badge variant="secondary">公开商品数据</Badge>
             <h1 className="type-page-title mt-5">{product.name}</h1>
             <p className="type-body-muted mt-5 max-w-2xl">{product.description}</p>
@@ -63,16 +63,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </div>
           </div>
 
-          <Card>
+          <Card className="self-start">
             <CardHeader>
               <CardTitle className="flex items-center justify-between">
                 <span>{product.name}</span>
                 <span>{product.price}</span>
               </CardTitle>
             </CardHeader>
-            <CardContent className="grid gap-3">
+            <CardContent className="grid gap-0">
               {product.features.map(feature => (
-                <div className="type-body-sm glass-inset flex items-start gap-3 p-[var(--space-3)]" key={feature}>
+                <div className="type-body-sm feature-row flex items-start gap-3 first:border-t-0 first:pt-0" key={feature}>
                   <CheckCircle2 className="icon-control mt-0.5 text-primary" />
                   {feature}
                 </div>
