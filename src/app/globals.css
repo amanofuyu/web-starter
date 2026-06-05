@@ -48,10 +48,10 @@
 }
 
 :root {
-  --radius: 14px;
-  --radius-control: 14px;
-  --radius-card: 18px;
-  --radius-hero: 24px;
+  --radius: 10px;
+  --radius-control: 10px;
+  --radius-card: 14px;
+  --radius-hero: 20px;
   --radius-pill: 999px;
   --space-3: 0.75rem;
   --space-4: 1rem;
@@ -60,7 +60,7 @@
   --space-8: 2rem;
   --space-16: 4rem;
   --space-20: 5rem;
-  --text-display: 3.5rem;
+  --text-display: 3.25rem;
   --text-page-title: 2.25rem;
   --text-section-title: 1.125rem;
   --text-card-title: 1rem;
@@ -68,7 +68,7 @@
   --text-body-sm: 0.875rem;
   --text-caption: 0.75rem;
   --text-control: 0.875rem;
-  --leading-display: 0.95;
+  --leading-display: 1;
   --leading-title: 1.15;
   --leading-body: 1.75;
   --leading-compact: 1.35;
@@ -82,100 +82,100 @@
   --motion-base: 220ms;
   --motion-slow: 320ms;
   --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --background: #fbfaf9;
-  --foreground: #14171f;
+  --background: #ffffff;
+  --foreground: #0a2540;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: rgb(255 255 255 / 92%);
   --popover-foreground: var(--foreground);
-  --primary: #c21f30;
+  --primary: #635bff;
   --primary-foreground: #ffffff;
-  --primary-soft: #fff1f2;
-  --primary-soft-foreground: #6f111b;
-  --secondary: #eef1f4;
-  --secondary-foreground: #1b2430;
-  --muted: #f1f3f5;
-  --muted-foreground: #5d6673;
-  --accent: #f6ecee;
-  --accent-foreground: #5f1720;
-  --destructive: #c21f30;
+  --primary-soft: #f0efff;
+  --primary-soft-foreground: #3d33c6;
+  --secondary: #f6f9fc;
+  --secondary-foreground: #0a2540;
+  --muted: #f6f9fc;
+  --muted-foreground: #425466;
+  --accent: #eef6ff;
+  --accent-foreground: #0a2540;
+  --destructive: #df1b41;
   --destructive-foreground: #ffffff;
-  --info: #126e82;
+  --info: #00a4bd;
   --info-foreground: #ffffff;
-  --info-soft: #e8f6f8;
-  --info-soft-foreground: #0a5261;
-  --success: #197348;
+  --info-soft: #e7fbff;
+  --info-soft-foreground: #006d7a;
+  --success: #00d924;
   --success-foreground: #ffffff;
-  --success-soft: #eaf7f0;
-  --success-soft-foreground: #0f4d31;
-  --warning: #a65b0b;
+  --success-soft: #e9fbef;
+  --success-soft-foreground: #08712a;
+  --warning: #ffb84d;
   --warning-foreground: #ffffff;
-  --warning-soft: #fff3df;
-  --warning-soft-foreground: #6a3906;
-  --error: #c21f30;
+  --warning-soft: #fff7e6;
+  --warning-soft-foreground: #8a5400;
+  --error: #df1b41;
   --error-foreground: #ffffff;
-  --error-soft: #fff1f2;
-  --error-soft-foreground: #6f111b;
-  --border: #e1e4e8;
-  --input: #d8dde3;
-  --ring: #c21f30;
-  --shadow-glass-sm: 0 10px 28px rgb(20 23 31 / 8%), inset 0 1px 0 rgb(255 255 255 / 70%);
-  --shadow-glass-md: 0 18px 44px rgb(20 23 31 / 9%), inset 0 1px 0 rgb(255 255 255 / 72%);
-  --shadow-glass-lg: 0 28px 84px rgb(20 23 31 / 13%), inset 0 1px 0 rgb(255 255 255 / 76%);
-  --shadow-surface: 0 16px 42px rgb(20 23 31 / 7%);
+  --error-soft: #fff0f3;
+  --error-soft-foreground: #9f1239;
+  --border: #d9e2ec;
+  --input: #cbd6e2;
+  --ring: #635bff;
+  --shadow-glass-sm: 0 10px 28px rgb(10 37 64 / 8%), inset 0 1px 0 rgb(255 255 255 / 70%);
+  --shadow-glass-md: 0 18px 46px rgb(10 37 64 / 10%), inset 0 1px 0 rgb(255 255 255 / 74%);
+  --shadow-glass-lg: 0 30px 90px rgb(10 37 64 / 16%), inset 0 1px 0 rgb(255 255 255 / 76%);
+  --shadow-surface: 0 18px 45px rgb(10 37 64 / 8%);
 }
 
 @media (width >= 40rem) {
   :root {
-    --text-display: 4.25rem;
+    --text-display: 4rem;
     --text-page-title: 2.5rem;
   }
 }
 
 @media (width >= 64rem) {
   :root {
-    --text-display: 4.85rem;
+    --text-display: 4.65rem;
   }
 }
 
 .dark {
-  --background: #0f1115;
-  --foreground: #f6f3f1;
-  --card: #181b22;
+  --background: #0b1220;
+  --foreground: #f6f9fc;
+  --card: #111827;
   --card-foreground: var(--foreground);
   --popover: rgb(24 26 32 / 92%);
   --popover-foreground: var(--foreground);
-  --primary: #c21f30;
+  --primary: #8f8bff;
   --primary-foreground: #ffffff;
-  --primary-soft: rgb(194 31 48 / 16%);
-  --primary-soft-foreground: #ffd9dd;
-  --secondary: #222832;
-  --secondary-foreground: #eef1f4;
-  --muted: #1c2129;
-  --muted-foreground: #aab3be;
-  --accent: #331e23;
-  --accent-foreground: #ffe4e8;
-  --destructive: #c21f30;
+  --primary-soft: rgb(143 139 255 / 18%);
+  --primary-soft-foreground: #d8d6ff;
+  --secondary: #172033;
+  --secondary-foreground: #f6f9fc;
+  --muted: #141e2f;
+  --muted-foreground: #a7b3c2;
+  --accent: #172b4d;
+  --accent-foreground: #f6f9fc;
+  --destructive: #ff5470;
   --destructive-foreground: #ffffff;
-  --info: #126e82;
+  --info: #3dd9eb;
   --info-foreground: #ffffff;
-  --info-soft: rgb(18 110 130 / 18%);
-  --info-soft-foreground: #bdebf4;
-  --success: #197348;
+  --info-soft: rgb(61 217 235 / 16%);
+  --info-soft-foreground: #bdf7ff;
+  --success: #42e66a;
   --success-foreground: #ffffff;
-  --success-soft: rgb(25 115 72 / 18%);
-  --success-soft-foreground: #c5f2d8;
-  --warning: #a65b0b;
+  --success-soft: rgb(66 230 106 / 16%);
+  --success-soft-foreground: #cdf8d7;
+  --warning: #ffcf70;
   --warning-foreground: #ffffff;
-  --warning-soft: rgb(166 91 11 / 20%);
-  --warning-soft-foreground: #ffe0ad;
-  --error: #c21f30;
+  --warning-soft: rgb(255 207 112 / 16%);
+  --warning-soft-foreground: #ffe8b7;
+  --error: #ff5470;
   --error-foreground: #ffffff;
-  --error-soft: rgb(194 31 48 / 16%);
-  --error-soft-foreground: #ffd9dd;
+  --error-soft: rgb(255 84 112 / 16%);
+  --error-soft-foreground: #ffd1da;
   --border: rgb(255 255 255 / 14%);
   --input: rgb(255 255 255 / 18%);
-  --ring: #c21f30;
+  --ring: #8f8bff;
   --shadow-glass-sm: 0 10px 30px rgb(0 0 0 / 24%), inset 0 1px 0 rgb(255 255 255 / 10%);
   --shadow-glass-md: 0 22px 70px rgb(0 0 0 / 32%), inset 0 1px 0 rgb(255 255 255 / 11%);
   --shadow-glass-lg: 0 34px 100px rgb(0 0 0 / 40%), inset 0 1px 0 rgb(255 255 255 / 12%);
@@ -479,5 +479,168 @@
       linear-gradient(to right, rgb(225 228 232 / 46%) 1px, transparent 1px),
       linear-gradient(to bottom, rgb(225 228 232 / 46%) 1px, transparent 1px);
     background-size: 32px 32px;
+  }
+
+  .stripe-nav {
+    border-bottom: 1px solid rgb(217 226 236 / 72%);
+    background: rgb(255 255 255 / 78%);
+    backdrop-filter: blur(22px) saturate(1.2);
+  }
+
+  .dark .stripe-nav {
+    border-bottom-color: rgb(255 255 255 / 10%);
+    background: rgb(11 18 32 / 76%);
+  }
+
+  .stripe-hero {
+    background:
+      linear-gradient(180deg, rgb(255 255 255 / 0%), var(--background) 88%),
+      linear-gradient(180deg, #f6f9fc 0%, var(--background) 76%);
+  }
+
+  .stripe-hero-gradient {
+    position: absolute;
+    inset: -9rem -8rem auto -8rem;
+    height: 30rem;
+    transform: skewY(-8deg);
+    transform-origin: 0 0;
+    background:
+      radial-gradient(circle at 16% 18%, rgb(0 217 36 / 58%), transparent 15rem),
+      radial-gradient(circle at 46% 10%, rgb(99 91 255 / 72%), transparent 18rem),
+      radial-gradient(circle at 78% 18%, rgb(0 164 189 / 68%), transparent 16rem),
+      linear-gradient(100deg, #00d924 0%, #00a4bd 36%, #635bff 66%, #ffb84d 100%);
+    opacity: 0.92;
+  }
+
+  .stripe-hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgb(10 37 64 / 7%) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(10 37 64 / 7%) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(180deg, black, transparent 72%);
+    opacity: 0.55;
+  }
+
+  .dark .stripe-hero {
+    background:
+      linear-gradient(180deg, rgb(11 18 32 / 0%), var(--background) 88%),
+      linear-gradient(180deg, #111827 0%, var(--background) 76%);
+  }
+
+  .dark .stripe-hero-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 7%) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 7%) 1px, transparent 1px);
+  }
+
+  .stripe-workbench,
+  .stripe-terminal {
+    border: 1px solid rgb(255 255 255 / 12%);
+    border-radius: var(--radius-hero);
+    background:
+      radial-gradient(circle at 18% 0%, rgb(99 91 255 / 28%), transparent 18rem),
+      linear-gradient(180deg, #111827, #07111f);
+    box-shadow: 0 26px 80px rgb(10 37 64 / 26%);
+  }
+
+  .stripe-workbench::after {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(135deg, rgb(255 255 255 / 11%), transparent 42%);
+    content: "";
+    pointer-events: none;
+  }
+
+  .stripe-code-line {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-control);
+    background: rgb(255 255 255 / 6%);
+    color: #c7d2fe;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    padding: 0.75rem 0.875rem;
+  }
+
+  .stripe-product-row {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgb(255 255 255 / 10%);
+    border-radius: var(--radius-card);
+    background: rgb(255 255 255 / 6%);
+    padding: var(--space-4);
+  }
+
+  .stripe-product-row:hover {
+    transform: translateY(-2px);
+    background: rgb(255 255 255 / 9%);
+  }
+
+  .stripe-product-row::before {
+    position: absolute;
+    inset-block: 0;
+    left: 0;
+    width: 3px;
+    background: var(--stripe-row-accent);
+    content: "";
+  }
+
+  .stripe-product-cyan {
+    --stripe-row-accent: #3dd9eb;
+  }
+
+  .stripe-product-coral {
+    --stripe-row-accent: #ff5470;
+  }
+
+  .stripe-product-violet {
+    --stripe-row-accent: #8f8bff;
+  }
+
+  .stripe-product-amber {
+    --stripe-row-accent: #ffcf70;
+  }
+
+  .stripe-capability,
+  .stripe-stat {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    background: var(--card);
+    box-shadow: var(--shadow-surface);
+  }
+
+  .stripe-capability {
+    padding: var(--space-6);
+  }
+
+  .stripe-capability:hover {
+    transform: translateY(-2px);
+    border-color: rgb(99 91 255 / 28%);
+  }
+
+  .stripe-proof {
+    background:
+      radial-gradient(circle at 12% 0%, rgb(0 164 189 / 10%), transparent 22rem),
+      linear-gradient(180deg, var(--background), var(--secondary));
+  }
+
+  .stripe-stat {
+    padding: var(--space-5);
+  }
+
+  .stripe-terminal {
+    padding: var(--space-6);
+  }
+
+  @media (width < 40rem) {
+    .stripe-hero-gradient {
+      inset-inline: -15rem;
+      height: 24rem;
+    }
   }
 }

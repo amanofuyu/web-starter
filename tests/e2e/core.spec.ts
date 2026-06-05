@@ -22,7 +22,7 @@ test.describe('核心页面', () => {
   test('首页渲染商品入口', async ({ page }) => {
     await page.goto('/')
 
-    await expect(page.getByRole('heading', { name: '开箱即用的 C 端 Next.js 模板' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: '为 C 端产品准备的 Next.js 前端底座' })).toBeVisible()
     await expect(page.getByRole('link', { name: /Canvas Kit/ })).toBeVisible()
   })
 

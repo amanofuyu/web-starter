@@ -14,7 +14,7 @@ export function AppButton({ className, variant, ...props }: AppButtonProps) {
     <Button
       className={cn(
         'type-control motion-control',
-        isPrimary ? 'rounded-[var(--radius-pill)] shadow-[var(--shadow-glass-sm)]' : 'rounded-[var(--radius-control)] shadow-none',
+        isPrimary ? 'rounded-[var(--radius-pill)] shadow-[0_12px_28px_rgb(99_91_255_/_24%)]' : 'rounded-[var(--radius-pill)] shadow-none',
         className,
       )}
       variant={variant}
