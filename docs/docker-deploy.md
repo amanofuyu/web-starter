@@ -4,6 +4,7 @@
 
 ```bash
 export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh"
+nvm use
 corepack pnpm@11.5.1 build
 docker build -t c-starter .
 ```
