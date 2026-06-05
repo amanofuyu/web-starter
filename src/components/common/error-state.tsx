@@ -14,7 +14,7 @@ export function ErrorState({
   ...props
 }: ErrorStateProps) {
   return (
-    <div className={cn('glass-inset border-error/30 bg-error-soft p-[var(--space-6)] text-error-soft-foreground', className)} {...props}>
+    <div className={cn('surface-panel border-error/30 bg-error-soft p-[var(--space-6)] text-error-soft-foreground shadow-none', className)} {...props}>
       <div className="flex gap-3">
         <AlertTriangle className="icon-section mt-0.5 text-error" />
         <div>

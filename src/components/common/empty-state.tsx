@@ -14,8 +14,8 @@ export function EmptyState({
   ...props
 }: EmptyStateProps) {
   return (
-    <div className={cn('glass-inset flex min-h-40 flex-col items-center justify-center border-dashed p-[var(--space-8)] text-center', className)} {...props}>
-      <Inbox className="icon-empty mb-3 text-muted-foreground" />
+    <div className={cn('surface-panel flex min-h-40 flex-col items-center justify-center border-dashed p-[var(--space-8)] text-center', className)} {...props}>
+      <Inbox className="icon-empty mb-3 text-primary" />
       <h2 className="type-card-title">{title}</h2>
       <p className="type-body-sm mt-2 max-w-sm text-muted-foreground">{description}</p>
     </div>
