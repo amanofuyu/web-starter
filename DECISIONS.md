@@ -47,3 +47,11 @@ shadcn/ui 以源码形式进入仓库，适合 Codex 阅读和局部维护。`sr
 ## 2026-06-04：不构建 CLI
 
 本仓库是单模板 starter，不做模板市场、多模板 monorepo 或生成器 CLI，降低维护面和选择成本。
+
+## 2026-06-04：文档分层与 AI 边界检查
+
+`AGENTS.md` 作为 AI 代理唯一入口，`NEXTJS_AI_CONSTRAINTS.md` 专注 Next.js 细则，`docs/codex-playbook.md` 作为执行手册，领域文档只保留各自细则。这样减少重复规则导致的冲突。
+
+原始长规格不再保留为日常文档。仍有效的项目定位、技术栈、非目标、验证和安全要求已迁移到入口文档、README、领域文档和模板中。
+
+新增 `pnpm check:boundaries`，用轻量脚本检查 Client Component、页面和 shadcn 源码区的关键导入边界，并接入 `pnpm verify` 和 CI。

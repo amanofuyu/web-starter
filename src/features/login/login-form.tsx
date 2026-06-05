@@ -72,7 +72,7 @@ export function LoginForm() {
         />
         <AppButton className="w-full" type="submit">
           模拟登录
-          <ArrowRight className="size-4" />
+          <ArrowRight />
         </AppButton>
       </form>
     </Form>

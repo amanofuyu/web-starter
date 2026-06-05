@@ -7,6 +7,18 @@ import { cn } from '@/lib/utils'
 
 type AppButtonProps = React.ComponentProps<typeof Button> & VariantProps<typeof buttonVariants>
 
-export function AppButton({ className, ...props }: AppButtonProps) {
-  return <Button className={cn('rounded-md font-semibold', className)} {...props} />
+export function AppButton({ className, variant, ...props }: AppButtonProps) {
+  const isPrimary = !variant || variant === 'default' || variant === 'destructive'
+
+  return (
+    <Button
+      className={cn(
+        'type-control',
+        isPrimary ? 'rounded-[var(--radius-pill)] shadow-[var(--shadow-glass-sm)]' : 'rounded-[var(--radius-control)] shadow-none',
+        className,
+      )}
+      variant={variant}
+      {...props}
+    />
+  )
 }

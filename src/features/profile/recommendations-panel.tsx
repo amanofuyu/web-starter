@@ -23,17 +23,17 @@ export function RecommendationsPanel() {
   })
 
   return (
-    <Card className="overflow-hidden border-violet-200/70 bg-violet-50/40 dark:border-violet-400/20 dark:bg-violet-950/20">
+    <Card className="overflow-hidden">
       <CardHeader className="flex flex-row items-center justify-between gap-3">
         <div>
-          <CardTitle className="flex items-center gap-2 text-base">
-            <Sparkles className="size-4 text-violet-500" />
+          <CardTitle className="flex items-center gap-2">
+            <Sparkles className="icon-control text-primary" />
             客户端推荐面板
           </CardTitle>
-          <p className="mt-2 text-sm leading-6 text-muted-foreground">用户触发后再请求，展示 TanStack Query 的边界。</p>
+          <p className="type-body-sm mt-2 text-muted-foreground">用户触发后再请求，展示 TanStack Query 的边界。</p>
         </div>
         <AppButton disabled={isFetching} onClick={() => refetch()} size="sm" type="button" variant="outline">
-          <RefreshCcw className={isFetching ? 'size-4 animate-spin' : 'size-4'} />
+          <RefreshCcw className={isFetching ? 'animate-spin' : undefined} />
           刷新推荐
         </AppButton>
       </CardHeader>
@@ -42,16 +42,16 @@ export function RecommendationsPanel() {
           {(data?.items ?? []).map((item, index) => (
             <motion.div
               animate={{ opacity: 1, y: 0 }}
-              className="rounded-md border bg-background/80 p-3"
+              className="glass-inset p-[var(--space-3)]"
               initial={{ opacity: 0, y: 8 }}
               key={item.id}
-              transition={{ delay: index * 0.05 }}
+              transition={{ delay: index * 0.05, duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
             >
-              <div className="font-medium">{item.title}</div>
-              <p className="mt-1 text-sm text-muted-foreground">{item.reason}</p>
+              <div className="type-card-title">{item.title}</div>
+              <p className="type-body-sm mt-1 text-muted-foreground">{item.reason}</p>
             </motion.div>
           ))}
-          {!data ? <p className="text-sm text-muted-foreground">点击按钮后加载局部数据，首屏资料仍由服务端渲染。</p> : null}
+          {!data ? <p className="type-body-sm text-muted-foreground">点击按钮后加载局部数据，首屏资料仍由服务端渲染。</p> : null}
         </div>
       </CardContent>
     </Card>

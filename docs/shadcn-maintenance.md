@@ -7,9 +7,12 @@
 规则：
 
 - 不放业务逻辑。
+- 不导入 `src/features/*`、`src/server/*` 或 `src/lib/mocks/*`。
 - 不为了单个页面需求修改底层组件。
 - 不一次性安装完整组件库。
 - 需要稳定业务用法时，在 `src/components/common` 包装。
+
+这些边界由 `pnpm check:boundaries` 做轻量检查。
 
 ## 新增组件
 

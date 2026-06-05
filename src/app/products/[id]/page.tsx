@@ -43,42 +43,44 @@ export default async function ProductPage({ params }: ProductPageProps) {
   }
 
   return (
-    <PageContainer className="py-12">
-      <AppButton asChild size="sm" variant="ghost">
-        <Link href="/">
-          <ArrowLeft className="size-4" />
-          返回首页
-        </Link>
-      </AppButton>
+    <section className="diffuse-field min-h-[calc(100svh-4rem)] border-b">
+      <PageContainer className="section-y-compact">
+        <AppButton asChild size="sm" variant="ghost">
+          <Link href="/">
+            <ArrowLeft />
+            返回首页
+          </Link>
+        </AppButton>
 
-      <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_0.72fr]">
-        <div>
-          <Badge variant="secondary">公开商品数据</Badge>
-          <h1 className="mt-5 text-4xl font-semibold tracking-normal text-balance">{product.name}</h1>
-          <p className="mt-5 max-w-2xl text-lg leading-8 text-muted-foreground">{product.description}</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <AppButton>加入项目模板</AppButton>
-            <AppButton variant="outline">查看接入说明</AppButton>
+        <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_0.72fr]">
+          <div>
+            <Badge variant="secondary">公开商品数据</Badge>
+            <h1 className="type-page-title mt-5">{product.name}</h1>
+            <p className="type-body-muted mt-5 max-w-2xl">{product.description}</p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <AppButton>加入项目模板</AppButton>
+              <AppButton variant="outline">查看接入说明</AppButton>
+            </div>
           </div>
-        </div>
 
-        <Card className="border-yellow-200/80 bg-yellow-50/50 dark:border-yellow-400/20 dark:bg-yellow-950/20">
-          <CardHeader>
-            <CardTitle className="flex items-center justify-between">
-              <span>{product.name}</span>
-              <span>{product.price}</span>
-            </CardTitle>
-          </CardHeader>
-          <CardContent className="grid gap-3">
-            {product.features.map(feature => (
-              <div className="flex items-start gap-3 rounded-md bg-background/70 p-3 text-sm" key={feature}>
-                <CheckCircle2 className="mt-0.5 size-4 text-primary" />
-                {feature}
-              </div>
-            ))}
-          </CardContent>
-        </Card>
-      </div>
-    </PageContainer>
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center justify-between">
+                <span>{product.name}</span>
+                <span>{product.price}</span>
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="grid gap-3">
+              {product.features.map(feature => (
+                <div className="type-body-sm glass-inset flex items-start gap-3 p-[var(--space-3)]" key={feature}>
+                  <CheckCircle2 className="icon-control mt-0.5 text-primary" />
+                  {feature}
+                </div>
+              ))}
+            </CardContent>
+          </Card>
+        </div>
+      </PageContainer>
+    </section>
   )
 }
