@@ -1,6 +1,6 @@
 # AGENTS.md
 
-本文档是 AI 编码代理在本仓库中的唯一入口。开始任务前先读这里；涉及 Next.js、RSC、缓存或安全边界时，再读 `NEXTJS_AI_CONSTRAINTS.md`；需要完整执行流程时，读 `docs/codex-playbook.md`。
+本文档是 AI 编码代理在本仓库中的唯一入口。开始任务前先读这里；涉及 Next.js、RSC、缓存或安全边界时，再读 `NEXTJS_AI_CONSTRAINTS.md`；需要完整执行流程时，读 `docs/codex-playbook.md`。编写任务说明时，可使用 `docs/templates/ai-task.md`、`docs/templates/bugfix-task.md` 和 `docs/templates/review-task.md`。
 
 ## 规则优先级
 

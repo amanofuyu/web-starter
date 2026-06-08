@@ -20,6 +20,8 @@
 
 `pnpm-workspace.yaml` 启用 `minimumReleaseAge: 1440` 和 `minimumReleaseAgeStrict: true`。因此 `@eslint-react/eslint-plugin` 使用已过成熟期的 `5.8.10`，而不是当天刚发布的 `5.8.11`。
 
+2026-06-08 维护更新：执行前通过 npm registry / `pnpm outdated` 查询最新版本，并遵守 `minimumReleaseAge` 成熟期限制。已升级 `@radix-ui/react-avatar` 到 `1.1.12`、`@radix-ui/react-dialog` 到 `1.1.16`、`@radix-ui/react-dropdown-menu` 到 `2.1.17`、`@radix-ui/react-label` 到 `2.1.9`、`@radix-ui/react-separator` 到 `1.1.9`、`@radix-ui/react-slot` 到 `1.2.5`、`@types/node` 到 `25.9.2`、`@types/react` 到 `19.2.17`。`@eslint-react/eslint-plugin` 的 registry latest 为 `5.8.16`，但未通过成熟期限制，因此升级到已成熟的 `5.8.13`。`lucide-react` latest 为 `1.17.0`，属于大版本升级，本次不纳入，需另开任务评估兼容性。
+
 ## 2026-06-04：选择 Next.js App Router
 
 项目定位是 C 端 starter，需要首屏和 SEO 友好。App Router 与 Server Components 能让页面级数据默认在服务端读取，减少客户端 bundle 和缓存误用。

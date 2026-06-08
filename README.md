@@ -36,11 +36,12 @@ Colorway Starter 是一个面向 C 端应用的 Next.js App Router starter。它
 - `NEXTJS_AI_CONSTRAINTS.md`：Next.js、Server/Client Component、缓存、API Route 和安全边界细则。
 - `docs/codex-playbook.md`：AI 日常执行流程和验证矩阵。
 - `docs/repo-map.md`：常见需求应该修改的位置。
+- `docs/templates/*`：任务说明、变更报告和 ADR 模板。
 
 ## Clone 后 TODO
 
 - [ ] 替换 `package.json` 的 `name`、页面 metadata 和文案。
-- [ ] 替换 `NEXT_PUBLIC_APP_NAME`、导航项、品牌色和 favicon。
+- [ ] 替换 `NEXT_PUBLIC_APP_NAME`、导航项、品牌色 token 和 favicon；品牌色优先集中改 `src/app/globals.css` 的语义变量。
 - [ ] 用真实业务数据替换 `src/lib/mocks/*`，但保留 `src/server/queries/*` 作为页面级读取入口。
 - [ ] 选择认证、数据库、支付、Analytics、Sentry、i18n 等方案前先做人工确认，不要直接引入。
 - [ ] 根据目标部署平台调整 Docker、环境变量和 CI。

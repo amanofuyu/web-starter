@@ -1,5 +1,7 @@
+import { recommendationsResponseSchema } from '@/lib/api/schemas'
+
 export function GET() {
-  return Response.json({
+  const payload = {
     items: [
       {
         id: 'rec-1',
@@ -12,5 +14,7 @@ export function GET() {
         reason: 'clone 后先改 metadata、导航、mock 数据和 README TODO。',
       },
     ],
-  })
+  }
+
+  return Response.json(recommendationsResponseSchema.parse(payload))
 }

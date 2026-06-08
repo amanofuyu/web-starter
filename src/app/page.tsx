@@ -142,9 +142,9 @@ export default async function HomePage() {
           </div>
           <div className="stripe-terminal">
             <div className="mb-5 flex items-center gap-2 text-slate-400">
-              <span className="size-2.5 rounded-full bg-[#ff5f57]" />
-              <span className="size-2.5 rounded-full bg-[#ffbd2e]" />
-              <span className="size-2.5 rounded-full bg-[#28c840]" />
+              <span className="terminal-dot-red size-2.5 rounded-full" />
+              <span className="terminal-dot-yellow size-2.5 rounded-full" />
+              <span className="terminal-dot-green size-2.5 rounded-full" />
             </div>
             <pre className="type-body-sm overflow-x-auto text-slate-200">
               <code>

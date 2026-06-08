@@ -20,6 +20,7 @@
 | 改主题 token | `src/app/globals.css` | 业务组件不要散落硬编码品牌色。 |
 | 改 Docker 部署 | `Dockerfile`、`docker-compose.yml`、`docs/docker-deploy.md` | standalone runtime 使用 `node server.js`。 |
 | 改验证流程 | `package.json`、`.github/workflows/ci.yml` | 同步更新 `docs/codex-playbook.md`。 |
+| 写任务说明 | `docs/templates/ai-task.md`、`docs/templates/bugfix-task.md`、`docs/templates/review-task.md` | 先选最贴近任务类型的模板。 |
 
 ## 不要优先修改的位置
 

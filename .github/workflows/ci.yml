@@ -27,3 +27,32 @@ jobs:
 
       - name: 运行质量门禁
         run: corepack pnpm@11.5.1 verify
+
+  main-extended:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v6
+
+      - name: 启用 Corepack
+        run: corepack enable
+
+      - name: 设置 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: 安装依赖
+        run: corepack pnpm@11.5.1 install --frozen-lockfile
+
+      - name: 安装 Playwright 浏览器
+        run: corepack pnpm@11.5.1 exec playwright install --with-deps chromium
+
+      - name: 运行端到端测试
+        run: corepack pnpm@11.5.1 test:e2e
+
+      - name: 构建 Docker 镜像
+        run: docker build -t c-starter .
