@@ -9,8 +9,17 @@
 3. 涉及目录选择时，查看 `docs/repo-map.md`。
 4. 涉及数据读取时，查看 `docs/data-fetching.md`。
 5. 涉及 UI 时，查看 `docs/ui-guidelines.md`、`docs/ui-quality-checklist.md` 和 `docs/shadcn-maintenance.md`。
+6. 涉及特定工程流程时，按下方“可选工程流程”读取对应文档。
 
 涉及依赖版本、Next.js、React、部署平台或规则变化时，必须联网查询官方文档或可信来源。
+
+## 可选工程流程
+
+这些流程是本仓库对外部 agent skill 的中文化、项目化改写。它们不替代 `AGENTS.md`、`NEXTJS_AI_CONSTRAINTS.md` 或 ADR 规则，只在对应任务类型中提供执行顺序。
+
+- 调试失败、运行时报错、偶发问题或性能退化：阅读 `docs/agents/diagnose.md`。
+- 新功能、bugfix、行为变更或重构：阅读 `docs/agents/tdd.md`。
+- 正式实现前需要验证状态模型、数据形状或 UI 方向：阅读 `docs/agents/prototype.md`。
 
 ## 实现流程
 

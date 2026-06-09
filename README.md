@@ -35,6 +35,7 @@ Colorway Starter 是一个面向 C 端应用的 Next.js App Router starter。它
 - `AGENTS.md`：AI 代理工作入口，包含规则优先级、环境、目录、验证和安全要求。
 - `NEXTJS_AI_CONSTRAINTS.md`：Next.js、Server/Client Component、缓存、API Route 和安全边界细则。
 - `docs/codex-playbook.md`：AI 日常执行流程和验证矩阵。
+- `docs/agents/*`：调试、TDD 和原型验证等可选工程流程。
 - `docs/repo-map.md`：常见需求应该修改的位置。
 - `docs/templates/*`：任务说明、变更报告和 ADR 模板。
 
