@@ -8,7 +8,7 @@
 2. 涉及 Next.js、RSC、缓存、API Route、Server Action 或安全边界时，阅读 `NEXTJS_AI_CONSTRAINTS.md`。
 3. 涉及目录选择时，查看 `docs/repo-map.md`。
 4. 涉及数据读取时，查看 `docs/data-fetching.md`。
-5. 涉及 UI 时，查看 `docs/ui-guidelines.md` 和 `docs/shadcn-maintenance.md`。
+5. 涉及 UI 时，查看 `docs/ui-guidelines.md`、`docs/ui-quality-checklist.md` 和 `docs/shadcn-maintenance.md`。
 
 涉及依赖版本、Next.js、React、部署平台或规则变化时，必须联网查询官方文档或可信来源。
 

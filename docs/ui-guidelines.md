@@ -1,6 +1,6 @@
 # UI 指南
 
-本文档说明视觉和组件使用规则。基础代理规则见 `AGENTS.md`。
+本文档说明视觉和组件使用规则。基础代理规则见 `AGENTS.md`。交付前体验验收见 `docs/ui-quality-checklist.md`。
 
 ## 视觉方向
 
