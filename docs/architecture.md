@@ -11,9 +11,10 @@ src/app               路由、页面、布局和 API Routes
 src/components/ui     shadcn/ui 源码区
 src/components/common 项目级 UI 包装
 src/features          具体业务交互组件
-src/lib/api           API 错误、fetch 和 schema 工具
+src/lib/api           API 错误和 schema 工具
 src/lib/mocks         mock 数据源
 src/providers         客户端 provider
+src/server/api        服务端 JSON fetch 工具
 src/server/queries    页面级服务端读取入口
 tests                 单元测试和 E2E 测试
 ```

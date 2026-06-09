@@ -15,7 +15,7 @@
 | 增加通用按钮或状态包装 | `src/components/common/*` | 优先复用 shadcn 基础组件。 |
 | 新增 shadcn 基础组件 | `src/components/ui/*` | 先查官方文档，不放业务逻辑。 |
 | 新增 API Route | `src/app/api/*/route.ts` | 必须校验输入，避免泄露内部错误。 |
-| 改 API fetch 行为 | `src/lib/api/*` | 不要扩展成大型 API 框架。 |
+| 改 API fetch 行为 | `src/server/api/fetcher.ts`、`src/lib/api/*` | 服务端 JSON fetch 层改 fetcher；错误和 schema 工具改 `src/lib/api/*`。 |
 | 改环境变量 | `.env.example`、`src/lib/env.ts` | 区分 server-only 和 `NEXT_PUBLIC_*`。 |
 | 改主题 token | `src/app/globals.css` | 业务组件不要散落硬编码品牌色。 |
 | 改 Docker 部署 | `Dockerfile`、`docker-compose.yml`、`docs/docker-deploy.md` | standalone runtime 使用 `node server.js`。 |

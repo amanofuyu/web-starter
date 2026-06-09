@@ -125,6 +125,12 @@ rg -n "nvm|联网|use client|src/server/queries|变更报告|人工确认|NEXT_P
 rg -n "ADR|决策记录|DECISIONS|docs/templates/adr" AGENTS.md docs README.md .github/pull_request_template.md
 ```
 
+## 文档维护同步
+
+- 目录、边界或扩展点变化时，同步更新 `docs/repo-map.md` 和 `docs/architecture.md`。
+- 验证脚本或 CI 分层变化时，同步更新 `package.json`、`.github/workflows/ci.yml`、`.github/pull_request_template.md` 和本文档的验证矩阵。
+- Clone 后替换清单只维护在 `README.md`。`TODO.md` 只记录当前仓库维护临时事项，不复制 clone 清单。
+
 删除或迁移文档时，还应使用 `rg` 搜索旧文件名和旧标题，确认没有遗留引用。
 
 涉及 UI 时追加：
